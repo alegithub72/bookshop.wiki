@@ -1,0 +1,5 @@
+Bookshop is and example of EE application using java, JQuery and JQuery-ui.
+
+
+<img src="https://github.com/alegithub72/bookshop/blob/main/screenshot1.PNG" width="20%" height="20%"/>
+
