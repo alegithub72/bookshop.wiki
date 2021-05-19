@@ -1,4 +1,4 @@
-Bookshop is an example of EE application using java, JQuery and JQuery-ui.
+Bookshop is an example of a basic(java, jsp,servlet,REST Json Service) EE application using  JQuery and JQuery-ui.
 "Source repository.":https://github.com/alegithub72/bookshop
 <div style="display:flex;flex-direction:row">
 <img src="https://github.com/alegithub72/bookshop/blob/main/screenshot1.PNG" width="20%" height="20%"/>
